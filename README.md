@@ -110,6 +110,7 @@ Approach :
 | [1254-number-of-closed-islands](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1267-count-servers-that-communicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1389-create-target-array-in-the-given-order](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1480-running-sum-of-1d-array) |
@@ -419,6 +420,7 @@ Approach :
 | [0043-multiply-strings](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/0258-add-digits) |
+| [1389-create-target-array-in-the-given-order](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1389-create-target-array-in-the-given-order) |
 | [1920-build-array-from-permutation](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/MUHAMMAD-ANSHAR-M/Leetcode_problem/tree/master/2161-partition-array-according-to-given-pivot) |
